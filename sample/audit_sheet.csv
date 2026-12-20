@@ -1,0 +1,10 @@
+task,annotator decision,QC decision (task),QC decision (annotation),qc justification - task,qc justification - annotation,Findings,Annotator effort note,Status
+T-0001,Accept,Accept,Accept,Meets the rubric; tests are behavioural.,Annotation complete.,No issues.,Effort in line with task size.,Closed
+T-0002,Accept,Reject,Accept,,Annotation fine; task rejected on difficulty.,Model solved 5/5 runs; too easy.,,Closed
+T-0003,Reject,Reject,Accept,Repository does not build at base commit.,Correctly rejected by annotator.,Confirmed build failure.,,Closed
+T-0004,Accept,Accept,Rework,Task fine.,Justification too thin; asked for rework.,Annotation reworked once.,Rework took about an hour.,Open
+T-0005,Accept,Reject,Accept,Tests check implementation details.,,Tests brittle to valid alternatives.,,Open
+T-0007,Accept,Reject,Reject,Instruction leaks the solution.,Annotator missed the leak.,Leak confirmed in instruction.,,Closed
+T-0009,Reject,Reject,Accept,Change is a version bump only.,Correct call.,,,Closed
+T-0010,Accept,Accept,Accept,Solid task.,Clear justification.,No issues.,,Closed
+T-0011,Accept,Accept,Accept,Good task.,Good annotation.,Added late; not in platform export.,,Open

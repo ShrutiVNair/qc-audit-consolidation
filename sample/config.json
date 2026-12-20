@@ -1,0 +1,57 @@
+{
+  "task_id_upper": true,
+  "required_sources": ["platform", "audit"],
+  "sources": [
+    {
+      "name": "platform",
+      "path": "platform_export.csv",
+      "columns": {
+        "Task ID": "task_id",
+        "Task Category": "category",
+        "Annotator ID": "annotator_id",
+        "Annotator Task Decision": "annotator_decision",
+        "Annotation Duration (mins)": "annotation_minutes",
+        "Reviewer ID": "qc_reviewer_id",
+        "QC Task Decision": "qc_task_decision",
+        "QC Annotation Decision": "qc_annotation_decision",
+        "QC Duration (mins)": "qc_minutes",
+        "Annotation Session": "annotation_session_id",
+        "QC Session": "qc_session_id"
+      }
+    },
+    {
+      "name": "audit",
+      "path": "audit_sheet.csv",
+      "columns": {
+        "task": "task_id",
+        "annotator decision": "annotator_decision",
+        "QC decision (task)": "qc_task_decision",
+        "QC decision (annotation)": "qc_annotation_decision",
+        "qc justification - task": "qc_task_justification",
+        "qc justification - annotation": "qc_annotation_justification",
+        "Findings": "audit_findings",
+        "Annotator effort note": "audit_note",
+        "Status": "audit_status"
+      }
+    },
+    {
+      "name": "sqc",
+      "path": "sqc_review.csv",
+      "columns": {
+        "Task": "task_id",
+        "Second reviewer": "sqc_reviewer_id",
+        "Final decision": "sqc_decision",
+        "Reason": "sqc_justification"
+      }
+    }
+  ],
+  "precedence": {
+    "annotator_decision": ["audit", "platform"],
+    "qc_task_decision": ["audit", "platform"],
+    "qc_annotation_decision": ["audit", "platform"]
+  },
+  "compare": ["annotator_decision", "qc_task_decision", "qc_annotation_decision"],
+  "decision_values": {
+    "needs changes": "Rework"
+  }
+}

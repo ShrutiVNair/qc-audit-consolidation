@@ -1,0 +1,12 @@
+Task ID,Task Category,Annotator ID,Annotator Task Decision,Annotation Duration (mins),Reviewer ID,QC Task Decision,QC Annotation Decision,QC Duration (mins),Annotation Session,QC Session
+t-0001,Bug fix,A01,accepted,95,R01,Accept,Accept,40,S-1001,Q-2001
+t-0002,Feature,A02,accepted,140,R01,Reject,Accept,55,S-1002,Q-2002
+t-0003,Refactor,A03,Rejected,60,R02,Reject,Accept,30,S-1003,Q-2003
+t-0004,Bug fix,A01,approve,80,R02,ACCEPT,Rework,35,S-1004,Q-2004
+t-0005,Feature,A04,accepted,170,R03,Accept,Accept,60,S-1005,Q-2005
+t-0006,Bug fix,A02,accepted,75,,,,,S-1006,
+t-0007,Refactor,A05,accepted,110,R03,Reject,Reject,45,S-1007,Q-2007
+t-0008,Feature,A03,accepted,130,R01,Accept,Accept,50,S-1008,Q-2008
+t-0008,Feature,A03,accepted,130,R01,Accept,Accept,50,S-1008,Q-2008
+t-0009,Bug fix,A04,Rejected,50,R02,Reject,Accept,25,S-1009,Q-2009
+t-0010,Feature,A05,accepted,150,R03,Accept,Accept,65,S-1010,Q-2010

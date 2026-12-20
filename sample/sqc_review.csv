@@ -1,0 +1,7 @@
+Task,Second reviewer,Final decision,Reason
+T-0001,S01,Accept,Agree with QC.
+T-0002,S01,Reject,Agree: too easy.
+T-0004,S02,Accept,
+T-0005,S02,Accept,Tests acceptable after second look; QC overruled.
+T-0007,S01,Reject,Agree with QC.
+T-0010,S02,Accept,Agree with QC.
