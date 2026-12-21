@@ -127,3 +127,7 @@ To use it on your own sheets, copy `sample/config.json`, point each source's `pa
 (add `"sheet"` and `"header_row"` for `.xlsx`), and map your column names onto the canonical fields
 listed in `SCHEMA` at the top of `qc_audit_merge.py`. Set `required_sources` to the sources every
 task should appear in, and add any extra decision spellings under `decision_values`.
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
